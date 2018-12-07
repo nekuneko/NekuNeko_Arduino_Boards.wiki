@@ -1,1 +1,1 @@
-In development.
+Nordic nRF52.
