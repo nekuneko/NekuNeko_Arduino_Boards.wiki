@@ -5,7 +5,7 @@ SoK son las siglas en inglés de System On Keyring, sistema en llavero, que es u
 
 
 ### Características de SoK
-Además de integrar un microcontrolador, un SoK, incorpora una sensórica básica, en el caso del modelo _SoK Zero_ sus características son:
+Además de integrar un microcontrolador, un SoK, incorpora una sensórica básica, en el caso del modelo _SoK Zero Dawn_ sus características son:
 
 * ATSAML21E18B. Microcontrolador Atmel ARM Cortex M0 @ 48MHz.
 * HJ-580. Módulo de comunicación bluetooth 4.0.
